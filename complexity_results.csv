@@ -1,0 +1,7 @@
+Label,Architecture,Trainable Parameters,Best Epoch,Best Validation Accuracy (%),Final Validation Accuracy (%),Training Loss at Best Epoch,Final Training Loss (epoch 20),Train-Validation Gap (pp)
+Width: Narrow,Conv 16 -> Conv 32 -> FC 10,25578,13,70.4,70.32,0.6628,0.5811,7.13
+Width: Medium,Conv 32 -> Conv 64 -> FC 10,60362,7,72.42,71.22,0.5725,0.2344,8.54
+Width: Wide,Conv 64 -> Conv 128 -> FC 10,157578,9,73.7,71.16,0.3851,0.1451,13.45
+Depth: 1 conv layer,Conv 32 -> FC 10,82826,10,66.4,64.66,0.6822,0.5056,10.82
+Depth: 3 conv layers,Conv 32 -> Conv 64 -> Conv 128 -> FC 10,113738,7,76.22,74.16,0.4271,0.0849,9.88
+Depth: 4 conv layers,Conv 32 -> Conv 64 -> Conv 128 -> Conv 256 -> FC 10,398666,7,76.56,76.24,0.2221,0.0596,16.5

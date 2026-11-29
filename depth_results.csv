@@ -1,0 +1,4 @@
+Experiment,Variation,Architecture,Trainable Parameters,Best Epoch,Best Validation Accuracy (%),Training Loss at Best Epoch,Training Accuracy at Best Epoch (%),Validation Loss at Best Epoch,Final Training Loss (epoch 20),Final Validation Accuracy (%),Training Time (seconds),Train-Validation Gap (pp)
+Depth,1 conv layer,Conv 32 -> FC 10,82826,10,66.4,0.6822,77.22,1.0104,0.5056,64.66,450.1,10.82
+Depth,3 conv layers,Conv 32 -> Conv 64 -> Conv 128 -> FC 10,113738,7,76.22,0.4271,86.1,0.7139,0.0849,74.16,495.2,9.88
+Depth,4 conv layers,Conv 32 -> Conv 64 -> Conv 128 -> Conv 256 -> FC 10,398666,7,76.56,0.2221,93.06,0.7454,0.0596,76.24,514.1,16.5
